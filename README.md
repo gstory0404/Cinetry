@@ -6,6 +6,8 @@
 
 Cinetry 是一款专为媒体爱好者设计的跨平台客户端软件，软件不提供任何数据，整合用户添加的媒体服务器（如 Jellyfin、Emby、CMS 、webdav、Subsonic、Navidrom、GD音乐台、audiobookshelf、道理鱼、飞牛影视和IPTV）的功能。通过强大的数据导入、聚合搜索和一键切换功能，Cinetry 让用户能够轻松管理多台媒体服务器中的内容，并享受一致的用户体验，无论是在 Windows、macOS、Linux、TV、Android 还是 iOS 平台上。纯本地客户端，不扫库仅通过接口获取当前页面展示所需数据。[使用文档](https://cinetry.gstory.cn)
 
+<img src="https://raw.githubusercontent.com/gstory0404/Cinetry/refs/heads/master/cinetry_shows.png" width="500" alt="Image 1">
+
 # 下载
 
 > iOS借助爱思助手、巨魔安装，打赏任意金额留言邮箱获取邀请TestFlight链接
@@ -22,10 +24,6 @@ Cinetry 是一款专为媒体爱好者设计的跨平台客户端软件，软件
 ## TODO
 
 - Web(docker版)适配中
-
-|                                                                                                                          |                                                                                                                             |
-| ------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------- |
-| <img src="https://raw.githubusercontent.com/gstory0404/Cinetry/refs/heads/master/pc2.png" width="500" alt="Image 1">| <img src="https://raw.githubusercontent.com/gstory0404/Cinetry/refs/heads/master/phone2.jpg" width="200" alt="Image 2"> |
 
 ### 下载地址
 
